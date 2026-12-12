@@ -45,11 +45,11 @@
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
-- Bảng 2×2 (TP, FP, FN, TN): …
-- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: …
-- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: …
-- Một lý do AUC theo khung giờ bị lệch: …
-- Giai đoạn COVID hiện ra ở kiểm định nào: …
+- Bảng 2×2 (TP, FP, FN, TN): 843; 6.128; 1.709; 29.775 lượt nhập viện. TP = 2.552 − 1.709; FP = 6.971 − 843; TN = (38.455 − 2.552) − 6.128. [Wong và cộng sự, JAMA Internal Medicine 2021](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307).
+- Độ nhạy / PPV / độ đặc hiệu / số cảnh báo cho một ca thật: 843/2.552 = 33,0%; 843/6.971 = 12,1%; 29.775/35.903 = 82,9%; 6.971/843 ≈ 8,27 cảnh báo cho một ca thật (khoảng 8 lượt cần xem nếu làm tròn như bài báo).
+- Vì sao nhãn khởi phát theo can thiệp làm AUC phát triển cao hơn: Nếu thời điểm khởi phát được xác định quanh lúc bác sĩ bắt đầu can thiệp, dữ liệu gần thời điểm ấy có thể phản ánh sự nghi ngờ và hành động của bác sĩ. Mô hình khi đó học dấu hiệu của việc đã nhận ra bệnh, nên AUC lúc phát triển có thể cao mà không chứng minh được khả năng cảnh báo sớm hơn lâm sàng.
+- Một lý do AUC theo khung giờ bị lệch: Nhiều dự đoán theo giờ của cùng một lượt nhập viện không độc lập; tính mỗi giờ như một quan sát riêng làm các giờ dễ dự đoán lặp lại nhiều lần và làm nhẹ tác động của vài cảnh báo sai gây mệt mỏi cho bác sĩ. Bài báo ghi AUC theo lượt là 0,63, còn theo khung giờ là 0,72–0,76.
+- Giai đoạn COVID hiện ra ở kiểm định nào: CUSUM trên chuỗi tỷ lệ cảnh báo (thay chuỗi tỷ lệ đề xuất duyệt trong bài bằng tỷ lệ cảnh báo theo tuần/tháng) có thể phát hiện thay đổi kéo dài. Cần đối chiếu số bệnh nhân làm mẫu số và nhật ký vận hành; tăng cảnh báo chưa đủ để kết luận hiệu năng mô hình giảm khi chưa có nhãn thật.
 
 ## 7 · Epic và COVID (không chấm điểm)
 

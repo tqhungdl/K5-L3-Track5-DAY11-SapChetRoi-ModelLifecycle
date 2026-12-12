@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1 (G1–G5); Lab A bước 1; Phần B mục 0–1; capstone G1–G2; mục 1 và ca Knight Capital trong báo cáo vòng đời |
+| 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1 (G1–G5); Lab A bước 1; Phần B mục 0–1 và bài đọc mục 6; capstone G1–G2; mục 1 và ca Knight Capital trong báo cáo vòng đời |
 | 2 | | | | |
 | 3 | | | | Chu trình 3; Lab A bước 2–3; Phần B mục 4; Capstone GS–G5; SR 11-7 |
 
@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @SonVinUni · Võ Sỹ Thái Sơn · 2A202603623
 
-- Việc đã làm: Xác định bằng chứng và người ký cho G1–G5; đăng ký DriverFast 2.0, ghi nhận lần cổng từ chối và chuyển đúng qua kiểm định sang vận hành; đăng ký giả thuyết trước và phân tích PSI bootstrap; điền hai kiểm soát G1–G2 của ma trận; đối chiếu ca Knight Capital với lệnh SEC.
+- Việc đã làm: Xác định bằng chứng và người ký cho G1–G5; đăng ký DriverFast 2.0, ghi nhận lần cổng từ chối và chuyển đúng qua kiểm định sang vận hành; đăng ký giả thuyết trước, phân tích PSI bootstrap và làm bài đọc Epic; điền hai kiểm soát G1–G2 của ma trận; đối chiếu ca Knight Capital với lệnh SEC.
 - Điều học được: Mã băm và lịch sử chuyển giai đoạn giúp truy vết phiên bản; một p-value nhỏ cần đi cùng độ lớn PSI để đánh giá ý nghĩa vận hành.
