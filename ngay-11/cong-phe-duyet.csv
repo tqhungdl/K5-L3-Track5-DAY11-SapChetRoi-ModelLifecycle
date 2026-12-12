@@ -1,6 +1,6 @@
 cong,ten,bang_chung,nguoi_ky,ly_do
 G1,Duyệt thiết kế,EV-AIIA,RR_AI,Đánh giá tác động xác định mục đích tuyển dụng và người bị ảnh hưởng trước khi cho phép phát triển mô hình.
 G2,Duyệt dữ liệu,EV-DS,CHU_DL,Chủ dữ liệu kiểm tra nguồn và chất lượng dữ liệu huấn luyện; DPO cần đồng duyệt phần dữ liệu cá nhân qua DPIA.
-G3,Kiểm định độc lập,…,…,…
-G4,Duyệt triển khai,…,…,…
-G5,Rà soát sau triển khai,…,…,…
+G3,Kiểm định độc lập,EV-KD,KD,Nhóm Kiểm định ký báo cáo đánh giá độc lập để người xây mô hình không tự xác nhận kết quả của mình.
+G4,Duyệt triển khai,EV-GS,UB_AI,Ủy ban chỉ cho hệ thống cấp 3 vận hành khi có kế hoạch giám sát với ngưỡng và hành động; thiết kế giám sát của con người cũng phải được xem cùng hồ sơ.
+G5,Rà soát sau triển khai,EV-RS,RR_AI,Phòng Rủi ro AI rà lại chỉ số cảnh báo và các thay đổi để xác định bằng chứng kiểm định còn phù hợp hay phải trình Ủy ban.
