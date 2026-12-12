@@ -40,8 +40,8 @@
 
 ## 5 · Monitoring theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do, mỗi đoạn một câu: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 1, 3, 5, 6, 8, 10
+- Lý do, mỗi đoạn một câu: [1] Gộp sáu tháng che mất PSI T4 = 1.29 và không chứng minh được từng tháng ổn định. [3] 240 phép kiểm không hiệu chỉnh đa kiểm định nên p < 0.05 không đủ để kết luận trôi hay huấn luyện lại ngay. [5] Nhật ký không ghi bản cập nhật mô hình; DI tăng từ 0.91 lên 0.99 không chứng minh thay đổi đó gây cải thiện công bằng. [6] Chọn ngưỡng sau khi xem sáu tháng để chỉ một tháng vượt là đặt ngưỡng hậu nghiệm, không phải kiểm định đã đăng ký trước. [8] Không thấy trôi đầu vào không chứng minh độ chính xác giữ nguyên; T6 còn có ngưỡng 0.58 chưa được duyệt và thiếu nhãn kết quả thật. [10] p = 0.03 không qua hiệu chỉnh đa kiểm định, PSI Loại xe T5 chỉ 0.02 nên chưa phải bằng chứng trôi nghiêm trọng để dừng mô hình.
 
 ## 6 · Bài đọc Epic (không chấm điểm)
 
@@ -53,10 +53,10 @@
 
 ## 7 · Epic và COVID (không chấm điểm)
 
-- KTC 95% hiệu tỷ lệ tuần +21 so với −21: …
-- Tuần CUSUM báo động: …
-- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: …
-- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: …
+- KTC 95% hiệu tỷ lệ tuần +21 so với −21: Tỷ lệ cảnh báo là 1363/6634 = 20.55% ở tuần +21 và 953/10159 = 9.38% ở tuần −21; hiệu +11.16 điểm phần trăm, KTC Wald 95% [10.04, 12.29] điểm phần trăm, không chứa 0 (giả định các bệnh-nhân-ngày độc lập).
+- Tuần CUSUM báo động: +14 tuần. Dùng sáu tuần đầu làm nền (trung bình tỷ lệ 8.99%, độ lệch chuẩn mẫu 0.00434), z của tỷ lệ cảnh báo và CUSUM một phía k = 0.5, h = 5; tổng tích lũy vượt h tại tuần +14.
+- Bệnh-nhân-ngày không độc lập làm p-value thật lớn hơn hay nhỏ hơn: Lớn hơn; tương quan giữa nhiều ngày của cùng bệnh nhân làm cỡ mẫu hiệu dụng nhỏ hơn, sai số chuẩn tăng và kiểm định coi các ngày độc lập thường cho p-value quá nhỏ.
+- Trôi đầu vào hay trôi khái niệm, kết luận được gì khi chưa có nhãn: Biến động cơ cấu bệnh nhân là tín hiệu trôi đầu vào/dân số; tỷ lệ cảnh báo tăng khi số bệnh-nhân-ngày giảm cũng có thể báo hiệu thay đổi quan hệ giữa đầu vào và đầu ra, nhưng không đủ nhãn sepsis để kết luận trôi khái niệm hay mô hình hỏng. Cần điều tra cùng nhật ký vận hành và đánh giá lại khi có kết quả thật.
 
 ## 8 · Suy luận ngược EEOC (không chấm điểm)
 

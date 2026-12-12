@@ -118,7 +118,11 @@
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
+- **Cổng phê duyệt:** G1 do Phòng Rủi ro AI ký; G2 do Chủ dữ liệu ký và DPO đồng duyệt khi có dữ liệu cá nhân; G3 do Nhóm Kiểm định độc lập ký; G4 do Ủy ban Quản trị AI duyệt triển khai; G5 do Phòng Rủi ro AI rà soát và trình Ủy ban quyết định sau triển khai. Chủ sở hữu, bằng chứng và nhịp kiểm soát được ghi trong `capstone/khung-ai/ma-tran-kiem-soat.csv`.
+- **Sổ và nhật ký:** Chủ hệ thống chịu trách nhiệm lưu sổ mô hình, nhật ký quyết định và nhật ký thay đổi; Nhóm phát triển ghi phiên bản/mã băm, Phòng Rủi ro AI kiểm tra. Giữ nhật ký quyết định 5 năm từ ngày quyết định và sổ/nhật ký thay đổi 5 năm sau khi phiên bản ngừng dùng; lệnh giữ hồ sơ tạm dừng việc xóa. Nhân viên tuyển dụng và Chủ hệ thống xem hồ sơ cần xử lý; Rủi ro AI và Kiểm định xem bản cần thiết để rà soát; Kiểm toán nội bộ chỉ đọc; DPO truy cập khi xử lý yêu cầu dữ liệu cá nhân.
+- **Giám sát:** Theo dõi hằng tháng và sau mỗi thay đổi: PSI đầu vào cảnh báo 0.10/dừng 0.25; tỷ lệ khớp cảnh báo 0.68/dừng 0.60; DI giới tính cảnh báo 0.85/dừng 0.80; lệch tỷ lệ đề xuất duyệt cảnh báo 0.06/dừng 0.12. Cảnh báo gửi Chủ hệ thống và Phòng Rủi ro AI; ngưỡng dừng kích hoạt chuyển sang xét thủ công và báo Ủy ban.
+- **Con người:** Nhân viên tuyển dụng xem từng đề xuất, có quyền đảo quyết định và ghi lý do. Chủ hệ thống tạm dừng trong tối đa 2 giờ làm việc từ khi nhận cảnh báo dừng; Phòng Rủi ro AI có quyền yêu cầu dừng ngay, còn Ủy ban quyết định khôi phục hoặc ngừng dùng.
+- **Thay đổi và kết thúc vòng đời:** Thay mô hình, mã/đặc trưng, ngưỡng hoặc nguồn dữ liệu phải có người đề xuất, được ghi vào nhật ký và qua cổng phù hợp trước khi chạy; thay đổi lớn cần kiểm định độc lập và Ủy ban duyệt lại triển khai. Chỉ huấn luyện lại khi đã xác định nguyên nhân và có nhãn kết quả đại diện; mọi phiên bản mới đi qua G2, G3, G4. Ngừng dùng nếu mục đích không còn phù hợp, dữ liệu không còn được phép dùng, hoặc chỉ số vẫn chạm ngưỡng dừng sau khắc phục và mô hình không đạt kiểm định lại.
 
 > Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
