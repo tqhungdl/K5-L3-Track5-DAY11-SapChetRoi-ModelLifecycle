@@ -4,9 +4,9 @@
 
 ## 1. Sổ đăng ký mô hình
 
-- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: …
-- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: …
-- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: …
+- Phiên bản đang vận hành và 8 ký tự đầu của mã băm mô hình: 2.0, `2d8267ed` (sổ `ket-qua/so-mo-hinh.json`).
+- Lần chuyển giai đoạn bị cổng từ chối, và vì sao: bước 2, `PHAT_TRIEN -> VAN_HANH` do `NHOM_PT` đề nghị; cổng từ chối vì nhảy qua `KIEM_DINH`, nhóm phát triển tự duyệt, thiếu `EV-GS` và `EV-CN`, không có ghi chú căn cứ. Lần thử được giữ trong lịch sử sổ.
+- Ai duyệt đưa vào vận hành, dựa trên bằng chứng nào: `UB_AI` duyệt bước 4, `KIEM_DINH -> VAN_HANH`, dựa trên `EV-KD;EV-GS;EV-CN`. Trước đó `CHU_HT` duyệt sang `KIEM_DINH` bằng `EV-DS;EV-CB;EV-MC`.
 
 ## 2. Sáu tháng giám sát
 

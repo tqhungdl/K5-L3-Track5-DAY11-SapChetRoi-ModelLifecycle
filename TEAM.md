@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1; Lab A bước 1; Phần B mục 0–1; capstone G1–G2; mục 1 báo cáo vòng đời |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 11
@@ -19,7 +19,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | | | |
+| Chu trình 1 · Cổng và bằng chứng | SonVinUni | | |
 | Chu trình 2 · Tái hiện quyết định | | | |
 | Chu trình 3 · Ngưỡng | | | |
 | Lab 11 | | | |
@@ -32,3 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Điền `tai-hien.csv`, điều tra T6 (mục 3 báo cáo vòng đời), Phần B mục 2–3 (đa kiểm định, CUSUM), hai dòng G3 và G4 của ma trận kiểm soát, và đoạn Apple Card ở mục 6.
 - Điều học được: Một ngưỡng bị đổi mà không có dòng nào trong nhật ký thay đổi thì không thể tái hiện hay giải trình được, và không biểu đồ trôi nào cho thấy điều đó.
+
+### @SonVinUni · Võ Sỹ Thái Sơn · 2A202603623
+
+- Việc đã làm: Xác định bằng chứng và người ký cho G1–G2; đăng ký DriverFast 2.0, ghi nhận lần cổng từ chối và chuyển đúng qua kiểm định sang vận hành; đăng ký giả thuyết trước và phân tích PSI bootstrap; điền hai kiểm soát G1–G2 của ma trận.
+- Điều học được: Mã băm và lịch sử chuyển giai đoạn giúp truy vết phiên bản; một p-value nhỏ cần đi cùng độ lớn PSI để đánh giá ý nghĩa vận hành.

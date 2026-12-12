@@ -6,18 +6,18 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Mẫu tháng t và tập kiểm định có cùng phân phối trên bốn đặc trưng; PSI lớn nhất chỉ do lấy mẫu | Ít nhất một đặc trưng đổi phân phối, khiến PSI lớn nhất tăng | 0,01 | Một phía, phía tăng |
+| Đặc trưng × tháng | Phân phối của đặc trưng trong tháng giống lúc kiểm định ở từng ô | Phân phối của đặc trưng trong tháng khác lúc kiểm định ở ít nhất một ô | 0,05; hiệu chỉnh 24 phép kiểm | Hai phía |
+| Tỷ lệ duyệt theo thời gian | Xác suất mô hình đề xuất duyệt ổn định ở mức T1–T2 | Xác suất đề xuất duyệt tăng hoặc giảm theo thời gian | 0,05; CUSUM k = 0,5 và h = 5 | Hai phía |
+| DI giới tính tháng t | DI không thấp hơn mức kiểm định 0,91 | DI thấp hơn mức kiểm định 0,91 | 0,05 | Một phía, phía giảm |
 
 ## 1 · PSI dưới H0
 
-- Phân vị 99 của PSI lớn nhất dưới H0: …
-- Các tháng bác bỏ H0 ở α đã đăng ký: …
-- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: …
-- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: …
-- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: …
+- Phân vị 99 của PSI lớn nhất dưới H0: 0.019 (`ket-qua/phan-b-psi-null.md`, 2.000 mẫu bootstrap, n = 800).
+- Các tháng bác bỏ H0 ở α đã đăng ký: T3, T4, T5, T6 (đều p bootstrap = 0.0005 < 0,01); T1 = 0.1059 và T2 = 0.3018 không bác bỏ.
+- Ở n = 800, ngưỡng 0,10 khắt khe hay lỏng so với phân phối không, vì sao: lỏng nếu mục tiêu là phát hiện khác biệt thống kê, vì 0,10 cao hơn nhiều so với phân vị 99 của PSI lớn nhất là 0.019; ngưỡng kinh nghiệm không điều chỉnh theo cỡ mẫu. Cần báo cả PSI để thấy độ lớn thực tế, không chỉ p-value.
+- (Không chấm điểm) Ngưỡng χ² hệ số 1/N có khớp p99 bootstrap không? Vì sao hệ số là 1/N chứ không phải 1/M + 1/N: Có, p99 của từng đặc trưng lần lượt là 0.017, 0.014, 0.017, 0.012 ở cả hai cách. Bootstrap giữ cố định 977 hồ sơ gốc và chỉ lấy mẫu lại 800 hồ sơ tháng; hệ số 1/M + 1/N chỉ dùng khi cả hai tập đều là mẫu ngẫu nhiên.
+- T4 và T6 đều có p bootstrap nhỏ nhất có thể, vậy hai tháng nghiêm trọng như nhau không, vì sao: Không. Với 2.000 lần lặp, 0.0005 là sàn độ phân giải p; PSI T4 = 1.286 lớn hơn nhiều so với T6 = 0.173. p-value đo độ khó giải thích bằng nhiễu dưới H0, không đo mức tác động.
 
 ## 2 · Đa kiểm định
 
