@@ -10,9 +10,9 @@
 
 ## 2. Sáu tháng giám sát
 
-- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: …
-- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): …
-- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: …
+- Tháng đầu tiên chạm ngưỡng dừng, và chỉ số nào: T4. PSI đầu vào đạt 1.29 so với ngưỡng dừng 0.25, tỷ lệ khớp giảm còn 0.57 so với ngưỡng dừng 0.60, và mức lệch tỷ lệ đề xuất duyệt đạt 0.32 so với ngưỡng dừng 0.12.
+- Tháng 4: nguyên nhân tìm thấy trong nhật ký thay đổi (ghi mã TD-..): TD-03 ghi nhận Phòng Đào tạo chuyển sang bộ đề B mà chưa báo cho chủ mô hình. Điểm bài kiểm tra có PSI 1.29, cao nhất trong bốn đặc trưng. TD-04 ghi nhận việc quy đổi điểm đề B về thang đề A ở T5, khi PSI điểm bài kiểm tra giảm xuống 0.00 theo báo cáo.
+- Tháng 5: nhóm nào bị ảnh hưởng, con số nào cho thấy: Ứng viên nữ được mô hình đề xuất duyệt với tỷ lệ 0.47, so với 0.56 ở nam, tương ứng DI 0.83. Tỷ lệ có tối đa hai năm kinh nghiệm là 0.77 ở nữ và 0.20 ở nam. Thay đổi nguồn tuyển TD-05 là căn cứ để kiểm tra thêm tỷ lệ duyệt theo nhóm kinh nghiệm.
 
 ## 3. Điều tra tháng 6
 
@@ -41,5 +41,5 @@
 - Knight Capital: loại sự cố theo mã của lab, và tháng DriverFast giống nhất: `THAY_DOI_KHONG_DUYET`, giống T6. Một máy chủ không nhận bản mã mới, trong khi thay đổi ngưỡng ở T6 cũng không có phê duyệt và không được ghi trong nhật ký thay đổi; cả hai phải được phát hiện qua vết thay đổi thay vì chỉ nhìn biểu đồ trôi.
 - Knight Capital: số email cảnh báo gửi trước giờ mở cửa, và vì sao không ai dừng hệ thống: 97 email “BNET rejects” trước 9:30. Theo [lệnh SEC, đoạn 19](https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf), email không được thiết kế thành cảnh báo hệ thống và nhân viên thường không xem khi nhận; Knight cũng thiếu quy trình dừng SMARS khi hoạt động bất thường (đoạn 21). Vì vậy tín hiệu không dẫn tới hành động dừng.
 - Apple Card: số hồ sơ NYDFS phân tích, và kết luận (VI_PHAM hoặc KHONG_VI_PHAM): Gần 400.000 người nộp đơn ở New York; KHONG_VI_PHAM (báo cáo NYDFS 3/2021 không thấy vi phạm luật cho vay công bằng, cả đối xử khác biệt lẫn tác động khác biệt).
-- SR 11-7: ba thành phần của thẩm định mô hình: …
-- SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn: …
+- SR 11-7: ba thành phần của thẩm định mô hình: Đánh giá tính hợp lý về khái niệm và bằng chứng phát triển, giám sát liên tục gồm kiểm tra quy trình và đối chiếu chuẩn, và phân tích kết quả thực tế. [SR 11-7, phụ lục, mục V](https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf#page=11).
+- SR 11-7: chỉ số nào trong `nguong.csv` đóng vai phân tích kết quả, và giới hạn của nó khi nhãn về muộn: `TY_LE_KHOP` là chỉ số gần nhất trong lab vì so đề xuất với quyết định cuối của nhân viên. Chỉ số này đo mức đồng thuận và có thể chịu ảnh hưởng nếu nhân viên dựa vào đề xuất. Khi nhãn kết quả thực tế về muộn, cần chờ đủ thời gian quan sát rồi đối chiếu theo lứa hồ sơ để đánh giá hiệu năng. [SR 11-7, phụ lục, mục V.3](https://www.federalreserve.gov/boarddocs/srletters/2011/sr1107a1.pdf#page=13).

@@ -34,9 +34,9 @@
 
 ## 4 · Lực kiểm định của DI
 
-- Các tháng có KTC 95% không chứa 0,80: …
-- Số ứng viên nữ cần để phát hiện DI = 0,80: …
-- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: …
+- Các tháng có KTC 95% không chứa 0,80: T4 có KTC [0.91, 1.00], nằm trên 0.80. T6 có KTC [0.50, 0.75], nằm dưới 0.80.
+- Số ứng viên nữ cần để phát hiện DI = 0,80: 362, tương đương khoảng 4 tháng nếu có khoảng 100 ứng viên nữ mỗi tháng. Đây là cận dưới theo xấp xỉ của bài với H0 DI = 0.91, kiểm định một phía, α = 0.05 và lực 0.80. Phép tính giả định tỷ lệ duyệt nam đã biết.
+- Nhóm đề xuất giám sát DI thế nào cho Ủy ban: Báo hằng tháng DI, KTC 95% và số hồ sơ theo giới. Khi mẫu tháng còn nhỏ, bổ sung kết quả gộp theo cửa sổ trượt cho các tháng cùng cấu hình và cùng điều kiện vận hành. Nếu có tín hiệu giảm mạnh hoặc thay đổi cấu hình, rà soát riêng ngay trong tháng theo ngưỡng vận hành.
 
 ## 5 · Monitoring theatre
 
@@ -60,6 +60,6 @@
 
 ## 8 · Suy luận ngược EEOC (không chấm điểm)
 
-- Quy tắc 4/5 là sàng lọc hay kiểm định: …
-- Rủi ro còn lại nếu bỏ báo cáo DI: …
-- Câu gửi Ủy ban: …
+- Quy tắc 4/5 là sàng lọc hay kiểm định: Đây là mốc sàng lọc theo tỷ số tỷ lệ tuyển chọn. Trong bài, KTC của T5 là [0.71, 0.96] và chứa 0.80, còn KTC của T6 là [0.50, 0.75] và nằm dưới mốc. Cỡ mẫu và độ bất định ảnh hưởng đến cách diễn giải tỷ số. [29 CFR § 1607.4(D), văn bản được dùng trong bài](https://www.law.cornell.edu/cfr/text/29/1607.4).
+- Rủi ro còn lại nếu bỏ báo cáo DI: Theo giả định của đề bài, chênh lệch tuyển chọn và rủi ro tác động bất lợi vẫn có thể tồn tại. Bỏ báo cáo làm giảm khả năng phát hiện sớm, điều tra nguyên nhân và lưu bằng chứng. Cần xem xét riêng nghĩa vụ áp dụng của từng nơi triển khai, gồm yêu cầu kiểm toán tại NYC và giám sát sau triển khai theo EU AI Act khi thuộc phạm vi áp dụng.
+- Câu gửi Ủy ban: Đề nghị đặt và rà soát ngưỡng DI dựa trên mức nền đã kiểm định, hậu quả của chênh lệch đối với ứng viên, khoảng tin cậy, cỡ mẫu và nghĩa vụ tại nơi triển khai.

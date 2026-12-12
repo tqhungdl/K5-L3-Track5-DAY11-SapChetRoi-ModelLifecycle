@@ -12,6 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Chu trình 1 (G1–G5); Lab A bước 1; Phần B mục 0–1; capstone G1–G2; mục 1 và ca Knight Capital trong báo cáo vòng đời |
 | 2 | | | | |
+| 3 | | | | Chu trình 3; Lab A bước 2–3; Phần B mục 4; Capstone GS–G5; SR 11-7 |
 
 ## Vai trong ba chu trình và Lab 11
 
@@ -19,14 +20,19 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Cổng và bằng chứng | SonVinUni | | |
+| Chu trình 1 · Cổng và bằng chứng | SonVinUni | | Người 3 |
 | Chu trình 2 · Tái hiện quyết định | | | |
-| Chu trình 3 · Ngưỡng | | | |
+| Chu trình 3 · Ngưỡng | Người 3 | | |
 | Lab 11 | | | |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### Người 3
+
+- Việc đã làm: Đặt ngưỡng cho bốn chỉ số, đối chiếu nhật ký giám sát sáu tháng với báo cáo áp ngưỡng và bổ sung hai kiểm soát GS–G5.
+- Điều học được: Cỡ mẫu theo nhóm ảnh hưởng đến độ rộng khoảng tin cậy của DI và khả năng phát hiện mức giảm so với mốc kiểm định.
 
 ### @chesschillchill
 
