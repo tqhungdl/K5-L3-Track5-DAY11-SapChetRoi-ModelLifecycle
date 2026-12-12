@@ -21,16 +21,16 @@
 
 ## 2 · Đa kiểm định
 
-- Số báo động chưa hiệu chỉnh / Bonferroni / BH: …
-- Ô bị loại sau hiệu chỉnh: …
-- Vì sao ô đó nhiều khả năng là báo động sai: …
+- Số báo động chưa hiệu chỉnh / Bonferroni / BH: 6 / 5 / 5
+- Ô bị loại sau hiệu chỉnh: T5 Loại xe
+- Vì sao ô đó nhiều khả năng là báo động sai: p = 3.06e-02 chỉ vừa dưới α = 0.05, không qua ngưỡng Bonferroni 0.00208. Với 24 phép kiểm, kỳ vọng 1.2 báo sai nếu không hiệu chỉnh, và PSI của Loại xe T5 chỉ 0.02. Nhật ký thay đổi không có thay đổi nào liên quan loại xe.
 
 ## 3 · CUSUM
 
-- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): …
-- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): …
-- Báo động không nối được với thay đổi nào trong nhật ký: …
-- Giải thích bằng ARL0: …
+- Điểm bắt đầu ước lượng của thay đổi ở T4 (mã quyết định): Q02406
+- Điểm bắt đầu ước lượng của thay đổi ở T6 (mã quyết định): Q04107
+- Báo động không nối được với thay đổi nào trong nhật ký: Báo động phía giảm ở T2 (Q01503, bắt đầu Q01494); nhật ký thay đổi chưa có dòng nào trước T3 ngoài TD-01 ở T0.
+- Giải thích bằng ARL0: Với ARL0 khoảng 465 mỗi phía, chuỗi 4800 quyết định kỳ vọng khoảng 10 báo động sai mỗi phía, nên một báo động lẻ ở T2 khi quá trình còn ổn định là bình thường và không có bằng chứng thay đổi.
 
 ## 4 · Lực kiểm định của DI
 

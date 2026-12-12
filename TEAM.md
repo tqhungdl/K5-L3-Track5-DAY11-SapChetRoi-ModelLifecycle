@@ -28,7 +28,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @chesschillchill
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Điền `tai-hien.csv`, điều tra T6 (mục 3 báo cáo vòng đời), Phần B mục 2–3 (đa kiểm định, CUSUM), hai dòng G3 và G4 của ma trận kiểm soát, và đoạn Apple Card ở mục 6.
+- Điều học được: Một ngưỡng bị đổi mà không có dòng nào trong nhật ký thay đổi thì không thể tái hiện hay giải trình được, và không biểu đồ trôi nào cho thấy điều đó.
